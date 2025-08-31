@@ -1,0 +1,19 @@
+name: CobraCurrency
+version: '1.0'
+main: com.orbitiz.cobraCurrency.cobraCurrency
+api-version: '1.21'
+author: [ Orbitiz ]
+softdepend: [PlaceholderAPI]
+commands:
+  votingcoins:
+    description: Manage and view Voting Coins
+    usage: "/votingcoins [give|take] <player> <amount>"
+    aliases: [vcoins, vcoin, vc]
+
+permissions:
+  cobracurrency.votingcoins.give:
+    description: Allows using /votingcoins give
+    default: op
+  cobracurrency.votingcoins.take:
+    description: Allows using /votingcoins take
+    default: op

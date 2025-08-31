@@ -1,0 +1,37 @@
+# -------------------------
+# Database
+# -------------------------
+database:
+  enabled: true            # false = YAML file storage; true = MySQL/MariaDB
+  host: "172.18.0.1"
+  port: 3306
+  database: "s134_Votingcoins"
+  username: "u134_JEUrtopqLM"
+  password: "RA+ISoKI=kS^E.E4LIbvI0tM"
+  useSSL: false
+  table-prefix: "votecoins_"
+  # HikariCP pool
+  pool:
+    maximumPoolSize: 10
+    minimumIdle: 2
+    maxLifetimeMs: 1800000   # 30m
+    keepaliveTimeMs: 300000  # 5m
+    connectionTimeoutMs: 15000
+
+leaderboard-rebuild-seconds: 60
+leaderboard-size: 100
+format-pattern: "#,###"
+
+# -------------------------------------------------------------------
+# CobraCurrency – Commands / Permissions / Placeholders Overview
+# (comments only – for staff reference)
+# -------------------------------------------------------------------
+# /votingcoins                    → balance
+# /votingcoins give <p> <amt>     → give (perm: cobracurrency.votingcoins.give)
+# /votingcoins take <p> <amt>     → take (perm: cobracurrency.votingcoins.take)
+# Placeholders:
+# %cobracurrency_votingcoins%
+# %cobracurrency_votingcoinsformatted%
+# %cobracurrency_votingcoinsleaderboard<#>%
+# %cobracurrency_votingcoinsleaderboard<#>_amount%
+# %cobracurrency_votingcoinsleaderboard<#>_amount_formatted%

@@ -1,0 +1,10 @@
+com\orbitiz\cobraCurrency\data\CurrencyManager.class
+com\orbitiz\cobraCurrency\data\LeaderboardCache.class
+com\orbitiz\cobraCurrency\commands\VotingCoinsCommand.class
+com\orbitiz\cobraCurrency\placeholders\CurrencyPlaceholderExpansion.class
+com\orbitiz\cobraCurrency\data\CurrencyStorage.class
+com\orbitiz\cobraCurrency\cobraCurrency.class
+com\orbitiz\cobraCurrency\data\CurrencyStorage$LeaderboardEntry.class
+com\orbitiz\cobraCurrency\util\NumberFormats.class
+com\orbitiz\cobraCurrency\data\SqlCurrencyStorage.class
+com\orbitiz\cobraCurrency\data\LeaderboardCache$Entry.class
